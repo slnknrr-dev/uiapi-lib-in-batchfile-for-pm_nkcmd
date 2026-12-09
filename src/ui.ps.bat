@@ -1,4 +1,5 @@
 @rem ui: dialogs: message, input, open, save, folder, notification. nkcmd package, PowerShell build, ABI 1..1
+@rem nkcmd-features: msgbox input open save folder toast
 @if not defined NKCMD_VER (@echo ui - part of nkcmd. Install it with: nkcmd pm add ui, then: nkcmd ui --help>&2&@"%WinDir%\System32\cmd.exe" /D /C exit /b -1&@goto :eof)
 @set /a ".ui.bad=((NKCMD_VER-1)|(1-NKCMD_VER))>>31"
 @if not "%.ui.bad%" == "0" (@set ".ui.bad="&@echo ui: needs nkcmd ABI 1, this nkcmd has ABI %NKCMD_VER%>&2&@"%WinDir%\System32\cmd.exe" /D /C exit /b -5&@goto :eof)

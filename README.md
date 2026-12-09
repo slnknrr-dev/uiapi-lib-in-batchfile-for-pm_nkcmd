@@ -9,7 +9,7 @@
 | builds | ps |
 | abi | 1 |
 
-Shows standard Windows dialogs from a batch file and prints the answer: a message box with buttons and a timeout, a text input, file and folder pickers, a tray notification. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Build: PowerShell.
+Shows standard Windows dialogs from a batch file and prints the answer: a message box with buttons and a timeout, a text input, file and folder pickers, a tray notification. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Builds: PowerShell.
 
 ## Install
 
@@ -40,7 +40,7 @@ for /f "delims=" %%f in ('nkcmd ui open --filter "Logs|*.log"') do echo chosen: 
 
 The message box stays on top of other windows. Dialogs need an interactive desktop. The tests that show dialogs run only with `NKTEST_UI=1`; then a message box appears for one second and a notification for two.
 
-From another batch file, call it with `call nkcmd ui ...`. `for /f` reads the output but loses the errorlevel; read the errorlevel from a direct `call`. An errorlevel below zero is an error of nkcmd or of the call: -1 bad arguments, -5 not supported by this build or this Windows.
+From another batch file, call it with `call nkcmd ui ...`. `for /f` reads the output but loses the errorlevel; read the errorlevel from a direct `call`. An errorlevel below zero is an error of nkcmd or of the call: -1 bad arguments, -5 not supported by this Windows.
 
 ## Build and test
 
