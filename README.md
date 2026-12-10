@@ -9,7 +9,7 @@
 | builds | ps |
 | abi | 1 |
 
-Shows standard Windows dialogs from a batch file and prints the answer: a message box with buttons and a timeout, a text input, file and folder pickers, a tray notification. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Builds: PowerShell.
+Shows standard Windows dialogs from a batch file and prints the answer: a message box with buttons and a timeout, a text input, file and folder pickers, a tray notification. A package for [nkcmd](https://github.com/slnknrr-dev/nkcmd-cli-in-batchfile-for-sysadmin), the command set for Windows in one batch file: it does nothing on its own, run it through `nkcmd`. Builds: PowerShell.
 
 ## Install
 
